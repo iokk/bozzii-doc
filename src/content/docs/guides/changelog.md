@@ -3,6 +3,14 @@ title: 更新日志
 description: 铂子 API 文档站点与接口能力更新记录。
 ---
 
+## 2026-12-04
+
+- **上线「铂子出图」在线工作台文档**：新增[铂子出图使用指南](/guides/bozzii-image/)，介绍如何通过统一账号登录 [https://image.bozzii.com](https://image.bozzii.com)、绑定 `ai.bozzii.com/keys` 令牌、使用 6 款预置生图模型与局部重绘编辑器，以及查看实时额度与充值入口。
+
+## 2026-11-26
+
+- **开放 Seedance 2.5 至标准定价与鹅组分组**：`seedance-2-5` 与 `seedance-2-5-flash` 现已接入 `标准定价`、`鹅组测试`、`鹅组开发` 分组（走按秒特价线路，按分辨率与秒数计费；仅支持公网 HTTPS 素材链接，不支持首尾帧与 Base64，详见[视频生成](/guides/videos/)）；`XSEEK官方` 分组保持火山方舟官方原版通道不变。
+
 ## 2026-11-25
 
 - **升级视频生成至官方原版火山方舟通道**：[视频生成](/guides/videos/) 模型统一规范为 `seedance-2-5`（映射官方 `doubao-seedance-2-5-260628`）与 `seedance-2-5-flash`（映射官方 `doubao-seedance-2-5-flash-261115`），完整支持单图首帧、首尾帧、多模态参考及 Base64 小图（≥300px）。

@@ -7,6 +7,10 @@ description: 使用 GPT Image 与 Gemini 生图模型生成图片的参数、返
 生图系列模型**不对个人用户开放，仅限经审核的企业客户用于内部开发、测试与调试**，不得用于面向中国境内公众的终端产品服务。接入前请阅读[服务条款](https://ai.bozzii.com/user-agreement)与[隐私政策](https://ai.bozzii.com/privacy-policy)。
 :::
 
+:::tip[使用「铂子出图」在线工作台]
+无需编写代码即可在线出图与局部重绘：访问 **[https://image.bozzii.com](https://image.bozzii.com)** 使用铂子账号登录后绑定 API 密钥即可体验，完整步骤见[铂子出图使用指南](/guides/bozzii-image/)。
+:::
+
 ## GPT Image 系列（推荐）
 
 通过标准 OpenAI Images 接口 `POST /v1/images/generations` 调用：

@@ -26,6 +26,12 @@ export default defineConfig({
             { slug: 'guides/streaming' },
             { slug: 'guides/vision' },
             { slug: 'guides/images' },
+            { slug: 'guides/bozzii-image' },
+            {
+              label: '打开铂子出图 ↗',
+              link: 'https://image.bozzii.com',
+              attrs: { target: '_blank', rel: 'noopener noreferrer' },
+            },
             { slug: 'guides/videos' },
           ],
         },
